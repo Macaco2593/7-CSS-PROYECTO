@@ -1,0 +1,229 @@
+@import url("https://googleapis.com");
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: white;
+  padding: 10px;
+}
+
+nav,
+nav > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#etiquetas {
+  justify-content: start;
+  overflow: hidden;
+  display: flex;
+  cursor: pointer;
+}
+
+#etiquetas > div {
+  flex-shrink: 0;
+  padding: 6px;
+  background-color: rgba(39, 39, 39, 0.7);
+  border: 0;
+  border-radius: 5px;
+  margin: 6px;
+  font-size: 12px;
+}
+
+#contenedorEtiquetas {
+  display: flex;
+  position: relative;
+}
+
+#flecha {
+  font-size: 20px;
+  position: absolute;
+  right: 0%;
+  top: 15%;
+  background-color: #0f0f0f;
+  padding: 2px;
+  border-radius: 100%;
+}
+
+nav > div > div {
+  padding: 5px;
+}
+nav {
+  justify-content: space-between;
+}
+
+nav svg {
+  cursor: pointer;
+}
+
+.usuario {
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+  cursor: pointer;
+}
+
+#logoYoutube {
+  display: inherit;
+  width: 100px;
+  height: auto;
+}
+
+.iconos,
+#flecha {
+  display: inherit;
+  width: 24px;
+  height: 24px;
+}
+
+#flecha > svg {
+  border-radius: 100px;
+}
+
+.navDerecha {
+  padding: 0 5px;
+}
+
+.navCentral {
+  padding: 0 5px;
+}
+
+.contenedorNavCentral {
+  flex: 1;
+  justify-content: end;
+}
+.buscador {
+  flex: 1;
+  display: flex;
+  padding: 0;
+  border: 1px solid;
+  border-radius: 10px;
+  border-color: #303030;
+  overflow: hidden;
+  max-width: 300px;
+}
+
+.buscador > div {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  max-width: 40px;
+  padding: 0 10px;
+  background-color: #222222;
+  border-color: #303030;
+}
+
+input {
+  background-color: #0f0f0f;
+  flex: 1;
+  color: white;
+  border: 0;
+  padding: 0 10px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background-color: rgba(15, 15, 15, 0.7);
+  z-index: 10;
+  backdrop-filter: blur(8px);
+}
+
+#contenedorVideos {
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 5px;
+  gap: 10px;
+}
+
+.video {
+  display: flex;
+  position: relative;
+  cursor: pointer;
+}
+
+.video > img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.video > span {
+  position: absolute;
+  right: 0%;
+  bottom: 0%;
+  font-size: 10px;
+  background-color: rgba(15, 15, 15, 0.7);
+  padding: 4px;
+  margin: 5px;
+  border-radius: 3px;
+}
+
+.videoCaption {
+  display: flex;
+  align-items: flex-start;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.caption {
+  padding: 0 5px;
+  flex: 1;
+}
+
+.autor {
+  padding: 5px 0;
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+.tresPuntos {
+  position: relative;
+}
+
+.videoCard {
+  border-radius: 10px;
+  transition:
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+  padding: 10px;
+}
+
+.videoCard:hover {
+  background-color: #142032;
+  box-shadow: 0 0 0 2px #142032;
+}
+
+@media (min-width: 638px) {
+  #contenedorVideos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 657px) {
+  .buscador {
+    flex: 0 0 24px;
+    width: 24px;
+    border: 0;
+    border-radius: 0;
+  }
+
+  input {
+    display: none;
+  }
+
+  .buscador > div {
+    width: 24px;
+    max-width: none;
+    padding: 0;
+    background: transparent;
+  }
+}
